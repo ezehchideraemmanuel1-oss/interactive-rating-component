@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: hsl(216, 12%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    width: 350px;
+    background: hsl(213, 19%, 18%);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.star{
+    width: 45px;
+    height: 45px;
+    background: hsl(213, 19%, 24%);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1{
+    color: white;
+    margin-bottom: 10px;
+}
+
+p{
+    color: hsl(217, 12%, 63%);
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.rating{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.rating button{
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: hsl(213, 19%, 24%);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rating button:hover{
+    background: hsl(25, 97%, 53%);
+}
+
+.submit-btn{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: hsl(25, 97%, 53%);
+    color: black;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.submit-btn:hover{
+    background: green;
+}

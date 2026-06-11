@@ -1,0 +1,127 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Interactive Rating Component</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:hsl(216, 12%, 8%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:350px;
+    background:hsl(213, 19%, 18%);
+    padding:25px;
+    border-radius:20px;
+}
+
+.star{
+    width:50px;
+    height:50px;
+    background:hsl(213, 19%, 24%);
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:20px;
+    font-size:20px;
+}
+
+#starDisplay{
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+h1{
+    color:white;
+    margin-bottom:10px;
+}
+
+p{
+    color:hsl(217, 12%, 63%);
+    margin-bottom:20px;
+    line-height:1.5;
+}
+
+.rating{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.rating button{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:hsl(213, 19%, 24%);
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.rating button:hover{
+    background:hsl(25, 97%, 53%);
+}
+
+.submit-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    background:hsl(25, 97%, 53%);
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="star">⭐</div>
+
+    <div id="starDisplay">⭐</div>
+
+    <h1>How did we do?</h1>
+
+    <p>
+        Please let us know how we did with your support request.
+        All feedback is appreciated to help us improve our offering!
+    </p>
+
+    <div class="rating">
+        <button onclick="rate(1)">1</button>
+        <button onclick="rate(2)">2</button>
+        <button onclick="rate(3)">3</button>
+        <button onclick="rate(4)">4</button>
+        <button onclick="rate(5)">5</button>
+    </div>
+
+    <button class="submit-btn">SUBMIT</button>
+
+</div>
+
+<script>
+function rate(number){
+    document.getElementById("starDisplay").textContent =
+        "⭐".repeat(number);
+}
+</script>
+<script src="script.js"></script
+</body>
+</html>
